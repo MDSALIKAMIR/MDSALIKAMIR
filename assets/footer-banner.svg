@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="MD Salik Amir — Futuristic Animated Footer">
+  <title>MD Salik Amir — Cyber Command Footer</title>
+  <defs>
+    <linearGradient id="ftr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#070D22"/>
+      <stop offset="100%" stop-color="#0D0722"/>
+    </linearGradient>
+    <linearGradient id="ftr-wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="ftr-wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="ftr-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <clipPath id="ftr-clip">
+      <rect x="8" y="8" width="1184" height="164" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="164" rx="16" fill="url(#ftr-bg)"/>
+
+  <g clip-path="url(#ftr-clip)">
+    <!-- Layered Animated Cyber Waves -->
+    <path fill="url(#ftr-wave-2)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,120 C220,75 420,165 640,120 C860,75 1040,150 1200,115 L1200,180 L0,180 Z;
+                M0,130 C240,165 440,80 660,125 C880,165 1040,85 1200,125 L1200,180 L0,180 Z;
+                M0,120 C220,75 420,165 640,120 C860,75 1040,150 1200,115 L1200,180 L0,180 Z"/>
+    </path>
+    <path fill="url(#ftr-wave-1)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,136 C260,168 480,96 720,138 C920,170 1080,104 1200,136 L1200,180 L0,180 Z;
+                M0,124 C240,94 460,166 700,124 C920,90 1080,160 1200,124 L1200,180 L0,180 Z;
+                M0,136 C260,168 480,96 720,138 C920,170 1080,104 1200,136 L1200,180 L0,180 Z"/>
+    </path>
+
+    <!-- Subtle Horizon Scan Line -->
+    <line x1="20" y1="32" x2="1180" y2="32" stroke="#1E3A8A" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Center Signature -->
+    <text x="600" y="64" text-anchor="middle" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="13" font-weight="700" letter-spacing="3.5">[ END OF TRANSMISSION // MSA COMMAND CENTER ]</text>
+    <text x="600" y="96" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="3">MD SALIK AMIR  •  BUILD • LEARN • DEPLOY</text>
+    <text x="600" y="122" text-anchor="middle" fill="#CBD5E1" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" letter-spacing="1.8">BIHAR, INDIA  |  BCA @ SANDIP UNIVERSITY (2027)  |  THANK YOU FOR VISITING</text>
+  </g>
+
+  <rect x="8" y="8" width="1184" height="164" rx="16" fill="none" stroke="url(#ftr-border)" stroke-width="1.8"/>
+</svg>

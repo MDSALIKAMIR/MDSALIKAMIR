@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Tech Stack Matrix — Core Skills and Technologies Learning">
+  <title>MSA Tech Stack Matrix</title>
+  <defs>
+    <linearGradient id="ts-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0C0822"/>
+    </linearGradient>
+    <linearGradient id="ts-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="324" rx="18" fill="url(#ts-bg)" stroke="url(#ts-border)" stroke-width="1.8"/>
+
+  <!-- Section 1 Header: Core Foundation -->
+  <circle cx="42" cy="54" r="5" fill="#00F0FF">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="58" y="59" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="13.5" font-weight="700" letter-spacing="2.4">TIER 01 // CORE SKILLS (FOUNDATION)</text>
+  <line x1="418" y1="54" x2="1166" y2="54" stroke="#1E3A8A" stroke-width="1.2"/>
+
+  
+    <g transform="translate(32, 92)">
+      <rect x="0" y="0" width="272" height="86" rx="12" fill="#0A132B" stroke="#38BDF8" stroke-width="1.4"/>
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#38BDF8"/>
+      <rect x="16" y="18" width="48" height="48" rx="10" fill="#050816" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="40" y="47" text-anchor="middle" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="15" font-weight="800">PY</text>
+      <text x="78" y="38" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1">PYTHON</text>
+      <text x="78" y="58" fill="#94A3B8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Core Language</text>
+      <rect x="202" y="14" width="54" height="20" rx="10" fill="#0C2538" stroke="#38BDF8" stroke-width="0.9"/>
+      <text x="229" y="27.5" text-anchor="middle" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" font-weight="700">CORE</text>
+    </g>
+    <g transform="translate(320, 92)">
+      <rect x="0" y="0" width="272" height="86" rx="12" fill="#0A132B" stroke="#00F0FF" stroke-width="1.4"/>
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#00F0FF"/>
+      <rect x="16" y="18" width="48" height="48" rx="10" fill="#050816" stroke="#00F0FF" stroke-width="1.2"/>
+      <text x="40" y="47" text-anchor="middle" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="15" font-weight="800">&lt;/&gt;</text>
+      <text x="78" y="38" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1">HTML5</text>
+      <text x="78" y="58" fill="#94A3B8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Web Structure</text>
+      <rect x="202" y="14" width="54" height="20" rx="10" fill="#0C2538" stroke="#00F0FF" stroke-width="0.9"/>
+      <text x="229" y="27.5" text-anchor="middle" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" font-weight="700">CORE</text>
+    </g>
+    <g transform="translate(608, 92)">
+      <rect x="0" y="0" width="272" height="86" rx="12" fill="#0A132B" stroke="#60A5FA" stroke-width="1.4"/>
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#60A5FA"/>
+      <rect x="16" y="18" width="48" height="48" rx="10" fill="#050816" stroke="#60A5FA" stroke-width="1.2"/>
+      <text x="40" y="47" text-anchor="middle" fill="#60A5FA" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="15" font-weight="800">{ }</text>
+      <text x="78" y="38" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1">CSS3</text>
+      <text x="78" y="58" fill="#94A3B8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">UI Styling</text>
+      <rect x="202" y="14" width="54" height="20" rx="10" fill="#0C2538" stroke="#60A5FA" stroke-width="0.9"/>
+      <text x="229" y="27.5" text-anchor="middle" fill="#60A5FA" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" font-weight="700">CORE</text>
+    </g>
+    <g transform="translate(896, 92)">
+      <rect x="0" y="0" width="272" height="86" rx="12" fill="#0A132B" stroke="#818CF8" stroke-width="1.4"/>
+      <rect x="0" y="0" width="272" height="3.5" rx="1.75" fill="#818CF8"/>
+      <rect x="16" y="18" width="48" height="48" rx="10" fill="#050816" stroke="#818CF8" stroke-width="1.2"/>
+      <text x="40" y="47" text-anchor="middle" fill="#818CF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="15" font-weight="800">DB</text>
+      <text x="78" y="38" fill="#F8FAFC" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1">SQL</text>
+      <text x="78" y="58" fill="#94A3B8" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Data &amp; Queries</text>
+      <rect x="202" y="14" width="54" height="20" rx="10" fill="#0C2538" stroke="#818CF8" stroke-width="0.9"/>
+      <text x="229" y="27.5" text-anchor="middle" fill="#818CF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" font-weight="700">CORE</text>
+    </g>
+
+  <!-- Animated Data Bus Connector -->
+  <g>
+    <line x1="32" y1="198" x2="1168" y2="198" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <rect x="40" y="196" width="90" height="4" rx="2" fill="#A855F7" opacity="0.9">
+      <animate attributeName="x" values="40;1070;40" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Section 2 Header: Exploring & Learning -->
+  <circle cx="42" cy="222" r="5" fill="#A855F7">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="58" y="227" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="13.5" font-weight="700" letter-spacing="2.4">TIER 02 // EXPLORED &amp; CURRENTLY LEARNING</text>
+  <line x1="468" y1="222" x2="1166" y2="222" stroke="#4C1D95" stroke-width="1.2"/>
+
+  
+    <g transform="translate(32, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#38BDF8"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">JS</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">JAVASCRIPT</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+    <g transform="translate(196, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#00F0FF"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#00F0FF" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">UI</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">REACT</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+    <g transform="translate(360, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#818CF8"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#818CF8" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#818CF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">VCS</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">GIT</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+    <g transform="translate(524, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#C084FC"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#C084FC" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">HUB</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">GITHUB</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+    <g transform="translate(688, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#60A5FA"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#60A5FA" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#60A5FA" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">OS</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">LINUX</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+    <g transform="translate(852, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#22D3EE"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#22D3EE" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#22D3EE" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">CTR</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">DOCKER</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+    <g transform="translate(1016, 242)">
+      <rect x="0" y="0" width="152" height="74" rx="12" fill="#0B1126" stroke="#4C1D95" stroke-width="1.3"/>
+      <rect x="0" y="0" width="152" height="3" rx="1.5" fill="#A855F7"/>
+      <circle cx="28" cy="36" r="16" fill="#050816" stroke="#A855F7" stroke-width="1.2"/>
+      <text x="28" y="40" text-anchor="middle" fill="#A855F7" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="800">CI</text>
+      <text x="52" y="34" fill="#F8FAFC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" font-weight="700">JENKINS</text>
+      <text x="52" y="52" fill="#C084FC" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" letter-spacing="0.8">EXPLORING</text>
+    </g>
+</svg>

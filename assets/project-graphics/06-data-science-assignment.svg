@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="Data Science Assignment — Project Preview">
+  <title>Data Science Assignment</title>
+  <defs>
+    <linearGradient id="p06-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040815"/>
+      <stop offset="55%" stop-color="#081028"/>
+      <stop offset="100%" stop-color="#110926"/>
+    </linearGradient>
+    <linearGradient id="p06-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <radialGradient id="p06-glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#00F0FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#040815" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="p06-clip">
+      <rect x="6" y="6" width="628" height="308" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="6" y="6" width="628" height="308" rx="16" fill="url(#p06-bg)"/>
+
+  <g clip-path="url(#p06-clip)">
+    <rect x="0" y="0" width="640" height="320" fill="url(#p06-glow)"/>
+    <!-- Subtle Digital Grid -->
+    <g stroke="#1E3A8A" stroke-opacity="0.16" stroke-width="1">
+      <line x1="0" y1="64" x2="640" y2="64"/>
+      <line x1="0" y1="128" x2="640" y2="128"/>
+      <line x1="0" y1="192" x2="640" y2="192"/>
+      <line x1="0" y1="256" x2="640" y2="256"/>
+      <line x1="128" y1="0" x2="128" y2="320"/>
+      <line x1="256" y1="0" x2="256" y2="320"/>
+      <line x1="384" y1="0" x2="384" y2="320"/>
+      <line x1="512" y1="0" x2="512" y2="320"/>
+    </g>
+
+    <!-- Top Project HUD Strip -->
+    <rect x="20" y="18" width="600" height="30" rx="8" fill="#0B132B" fill-opacity="0.82" stroke="#1E3A8A" stroke-width="1"/>
+    <circle cx="38" cy="33" r="4" fill="#3B82F6">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="37" fill="#3B82F6" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="700" letter-spacing="1.6">PRJ-06 // DATA ANALYTICS</text>
+    <rect x="466" y="23" width="144" height="20" rx="10" fill="#071B2E" stroke="#00F0FF" stroke-width="0.9"/>
+    <text x="538" y="36.5" text-anchor="middle" fill="#E2E8F0" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" font-weight="700" letter-spacing="1">LIVE DEMO</text>
+
+    <!-- Unique Project Artwork -->
+    
+    <g transform="translate(0, 6)">
+      <rect x="48" y="68" width="544" height="142" rx="12" fill="#071026" stroke="#1E3A8A" stroke-width="1.3"/>
+      <line x1="68" y1="202" x2="572" y2="202" stroke="#334155" stroke-width="1.5"/>
+      <rect x="82" y="156" width="32" height="46" rx="6" fill="#2563EB" fill-opacity="0.72" stroke="#2563EB" stroke-width="1.2"/><rect x="134" y="130" width="32" height="72" rx="6" fill="#3B82F6" fill-opacity="0.72" stroke="#3B82F6" stroke-width="1.2"/><rect x="186" y="144" width="32" height="58" rx="6" fill="#06B6D4" fill-opacity="0.72" stroke="#06B6D4" stroke-width="1.2"/><rect x="238" y="106" width="32" height="96" rx="6" fill="#00F0FF" fill-opacity="0.72" stroke="#00F0FF" stroke-width="1.2"/><rect x="290" y="120" width="32" height="82" rx="6" fill="#6366F1" fill-opacity="0.72" stroke="#6366F1" stroke-width="1.2"/><rect x="342" y="88" width="32" height="114" rx="6" fill="#8B5CF6" fill-opacity="0.72" stroke="#8B5CF6" stroke-width="1.2"/><rect x="394" y="110" width="32" height="92" rx="6" fill="#A855F7" fill-opacity="0.72" stroke="#A855F7" stroke-width="1.2"/><rect x="446" y="80" width="32" height="122" rx="6" fill="#00F0FF" fill-opacity="0.72" stroke="#00F0FF" stroke-width="1.2"/><rect x="498" y="98" width="32" height="104" rx="6" fill="#38BDF8" fill-opacity="0.72" stroke="#38BDF8" stroke-width="1.2"/>
+      <!-- Trend Line Overlay -->
+      <polyline points="98,154 150,126 202,140 254,104 306,118 358,86 410,108 462,78 514,94"
+        fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.9"/>
+      <circle cx="462" cy="78" r="5" fill="#00F0FF">
+        <animate attributeName="r" values="4;6.5;4" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="68" y="90" fill="#38BDF8" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">ANALYTICAL SIGNAL // DATA EXPLORATION</text>
+    </g>
+
+    <!-- Bottom Glass Overlay Caption -->
+    <rect x="20" y="236" width="600" height="64" rx="12" fill="#060D21" fill-opacity="0.88" stroke="#1E3A8A" stroke-width="1.1"/>
+    <rect x="20" y="236" width="4" height="64" rx="2" fill="url(#p06-border)"/>
+    <text x="38" y="264" fill="#FFFFFF" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="0.8">Data Science Assignment</text>
+    <text x="38" y="286" fill="#CBD5E1" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" letter-spacing="0.6">GITHUB PAGES  •  PRIMETRADE INTERNSHIP ASSIGNMENT</text>
+  </g>
+
+  <rect x="6" y="6" width="628" height="308" rx="16" fill="none" stroke="url(#p06-border)" stroke-width="1.8"/>
+</svg>

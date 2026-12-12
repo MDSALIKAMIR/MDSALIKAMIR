@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" role="img" aria-label="Animated cyber section divider">
+  <title>Cyber Section Divider</title>
+  <defs>
+    <linearGradient id="div-line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030712" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#2563EB" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="div-glow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="40" y1="18" x2="1160" y2="18" stroke="url(#div-line-grad)" stroke-width="2"/>
+  <line x1="180" y1="18" x2="1020" y2="18" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 8"/>
+  <!-- Animated Pulse Packet Left -> Right -->
+  <rect x="60" y="15.5" width="76" height="5" rx="2.5" fill="#00F0FF" filter="url(#div-glow)">
+    <animate attributeName="x" values="60;1064;60" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Center HUD Diamond -->
+  <g transform="translate(600, 18)">
+    <polygon points="0,-10 14,0 0,10 -14,0" fill="#050816" stroke="#00F0FF" stroke-width="1.8"/>
+    <polygon points="0,-5 7,0 0,5 -7,0" fill="#A855F7">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+</svg>

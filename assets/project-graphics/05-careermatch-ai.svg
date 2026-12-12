@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-label="CareerMatch AI — Project Preview">
+  <title>CareerMatch AI</title>
+  <defs>
+    <linearGradient id="p05-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040815"/>
+      <stop offset="55%" stop-color="#081028"/>
+      <stop offset="100%" stop-color="#110926"/>
+    </linearGradient>
+    <linearGradient id="p05-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="p05-glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.26"/>
+      <stop offset="65%" stop-color="#C084FC" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#040815" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="p05-clip">
+      <rect x="6" y="6" width="628" height="308" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="6" y="6" width="628" height="308" rx="16" fill="url(#p05-bg)"/>
+
+  <g clip-path="url(#p05-clip)">
+    <rect x="0" y="0" width="640" height="320" fill="url(#p05-glow)"/>
+    <!-- Subtle Digital Grid -->
+    <g stroke="#1E3A8A" stroke-opacity="0.16" stroke-width="1">
+      <line x1="0" y1="64" x2="640" y2="64"/>
+      <line x1="0" y1="128" x2="640" y2="128"/>
+      <line x1="0" y1="192" x2="640" y2="192"/>
+      <line x1="0" y1="256" x2="640" y2="256"/>
+      <line x1="128" y1="0" x2="128" y2="320"/>
+      <line x1="256" y1="0" x2="256" y2="320"/>
+      <line x1="384" y1="0" x2="384" y2="320"/>
+      <line x1="512" y1="0" x2="512" y2="320"/>
+    </g>
+
+    <!-- Top Project HUD Strip -->
+    <rect x="20" y="18" width="600" height="30" rx="8" fill="#0B132B" fill-opacity="0.82" stroke="#1E3A8A" stroke-width="1"/>
+    <circle cx="38" cy="33" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="37" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="700" letter-spacing="1.6">PRJ-05 // AI CAREER ENGINE</text>
+    <rect x="466" y="23" width="144" height="20" rx="10" fill="#071B2E" stroke="#C084FC" stroke-width="0.9"/>
+    <text x="538" y="36.5" text-anchor="middle" fill="#E2E8F0" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="9.5" font-weight="700" letter-spacing="1">LIVE DEMO</text>
+
+    <!-- Unique Project Artwork -->
+    
+    <g transform="translate(0, 8)">
+      <!-- Neural Matching Graph -->
+      <g stroke-width="1.6" fill="none">
+        <line x1="128" y1="98" x2="320" y2="138" stroke="#00F0FF" stroke-opacity="0.7"/>
+        <line x1="128" y1="142" x2="320" y2="138" stroke="#3B82F6" stroke-opacity="0.8"/>
+        <line x1="128" y1="186" x2="320" y2="138" stroke="#8B5CF6" stroke-opacity="0.7"/>
+        <line x1="320" y1="138" x2="512" y2="102" stroke="#00F0FF" stroke-opacity="0.85"/>
+        <line x1="320" y1="138" x2="512" y2="146" stroke="#C084FC" stroke-opacity="0.85"/>
+        <line x1="320" y1="138" x2="512" y2="186" stroke="#38BDF8" stroke-opacity="0.65"/>
+      </g>
+      <!-- Left Skill Nodes -->
+      <g font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+        <rect x="52" y="82" width="110" height="30" rx="15" fill="#0A1633" stroke="#00F0FF" stroke-width="1.3"/>
+        <text x="107" y="101" fill="#67E8F9">SKILLS</text>
+
+        <rect x="52" y="126" width="110" height="30" rx="15" fill="#0A1633" stroke="#3B82F6" stroke-width="1.3"/>
+        <text x="107" y="145" fill="#93C5FD">PROJECTS</text>
+
+        <rect x="52" y="170" width="110" height="30" rx="15" fill="#0A1633" stroke="#A855F7" stroke-width="1.3"/>
+        <text x="107" y="189" fill="#D8B4FE">GOALS</text>
+      </g>
+      <!-- Center AI Core -->
+      <g transform="translate(320, 138)">
+        <circle cx="0" cy="0" r="42" fill="#07112A" stroke="#00F0FF" stroke-width="2"/>
+        <circle cx="0" cy="0" r="52" fill="none" stroke="#A855F7" stroke-width="1.2" stroke-dasharray="10 6">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+        </circle>
+        <text x="0" y="-2" text-anchor="middle" fill="#FFFFFF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="13" font-weight="800">MATCH</text>
+        <text x="0" y="15" text-anchor="middle" fill="#00F0FF" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11" font-weight="700">AI CORE</text>
+      </g>
+      <!-- Right Career Path Nodes -->
+      <g font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+        <rect x="476" y="86" width="116" height="30" rx="15" fill="#0E1D3B" stroke="#00F0FF" stroke-width="1.3"/>
+        <text x="534" y="105" fill="#FFFFFF">ROLE FIT</text>
+
+        <rect x="476" y="130" width="116" height="30" rx="15" fill="#181238" stroke="#C084FC" stroke-width="1.3"/>
+        <text x="534" y="149" fill="#E9D5FF">ROADMAP</text>
+
+        <rect x="476" y="172" width="116" height="30" rx="15" fill="#0E1D3B" stroke="#38BDF8" stroke-width="1.3"/>
+        <text x="534" y="191" fill="#BAE6FD">INSIGHTS</text>
+      </g>
+    </g>
+
+    <!-- Bottom Glass Overlay Caption -->
+    <rect x="20" y="236" width="600" height="64" rx="12" fill="#060D21" fill-opacity="0.88" stroke="#1E3A8A" stroke-width="1.1"/>
+    <rect x="20" y="236" width="4" height="64" rx="2" fill="url(#p05-border)"/>
+    <text x="38" y="264" fill="#FFFFFF" font-family="'Segoe UI', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="0.8">CareerMatch AI</text>
+    <text x="38" y="286" fill="#CBD5E1" font-family="'Cascadia Code', 'Fira Code', 'Consolas', 'SFMono-Regular', monospace" font-size="11.5" letter-spacing="0.6">VERCEL DEPLOYMENT  •  AI-POWERED CAREER ALIGNMENT</text>
+  </g>
+
+  <rect x="6" y="6" width="628" height="308" rx="16" fill="none" stroke="url(#p05-border)" stroke-width="1.8"/>
+</svg>
